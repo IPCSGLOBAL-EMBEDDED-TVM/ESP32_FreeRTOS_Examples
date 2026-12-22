@@ -1,4 +1,4 @@
-## FreeRTOS-Based Industrial Temperature Monitoring and Emergency Alert System
+FreeRTOS-Based Industrial Temperature Monitoring and Emergency Alert System
 
 Project Overview
 
